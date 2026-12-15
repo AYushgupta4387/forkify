@@ -13,8 +13,22 @@
   "license": "ISC",
   "author": "Ayush Gupta",
   "type": "commonjs",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4"
+  },
+  "overrides": {
+    "@mischnic/json-sourcemap": {
+      "@lezer/lr": "1.4.12"
+    }
+  },
+  "dependencies": {
+    "core-js": "^3.51.0",
+    "fractional": "^1.0.0",
+    "regenerator-runtime": "^0.14.1"
   }
 }
